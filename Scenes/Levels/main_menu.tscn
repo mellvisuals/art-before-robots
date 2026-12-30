@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://ccepqwqods6sb"]
+
+[ext_resource type="Script" uid="uid://d4hietrisa5sv" path="res://main_menu.gd" id="1_qqk0j"]
+[ext_resource type="PackedScene" uid="uid://bh4yesyq31y7c" path="res://Intro/intro.tscn" id="2_vytfc"]
+[ext_resource type="Texture2D" uid="uid://xeh8sn4tfl0r" path="res://Icon.png" id="3_t475i"]
+
+[node name="Main Menu" type="Control" unique_id=117316133]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qqk0j")
+first_level = ExtResource("2_vytfc")
+
+[node name="Backgorund" type="TextureRect" parent="." unique_id=1500048688]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -580.0
+offset_top = -219.0
+offset_right = 628.0
+offset_bottom = 773.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_t475i")
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=491184321]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.5
+offset_top = -192.5
+offset_right = 192.5
+offset_bottom = 192.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="PlayButton" type="Button" parent="Buttons" unique_id=1188049407]
+unique_name_in_owner = true
+layout_mode = 2
+text = "START FIGHTING FOR ART"
+
+[node name="QuitButton" type="Button" parent="Buttons" unique_id=611108791]
+unique_name_in_owner = true
+layout_mode = 2
+text = "OR ESCAPE..."
