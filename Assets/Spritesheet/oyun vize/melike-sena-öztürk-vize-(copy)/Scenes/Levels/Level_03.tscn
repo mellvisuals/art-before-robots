@@ -1,0 +1,306 @@
+[gd_scene format=4 uid="uid://bjklcfm8xm844"]
+
+[ext_resource type="PackedScene" uid="uid://w7m6tehvvy3g" path="res://Scenes/Prefabs/player.tscn" id="1_ma2fm"]
+[ext_resource type="PackedScene" uid="uid://bfmh3fm2de78o" path="res://Scenes/Prefabs/Coin.tscn" id="2_3xfg0"]
+[ext_resource type="Script" uid="uid://g6oa1rfikatd" path="res://Scripts/GameManager.gd" id="3_lndkr"]
+[ext_resource type="Texture2D" uid="uid://jaegp53ccc7w" path="res://Assets/Spritesheet/platformPack_tilesheet.png" id="4_7qsfn"]
+[ext_resource type="Texture2D" uid="uid://besrnolu3qxdn" path="res://Assets/Spritesheet/platformPack_tile.png" id="5_7qsfn"]
+[ext_resource type="FontFile" uid="uid://qgc4vi5osk7v" path="res://Assets/Fonts/Star Choco.ttf" id="5_ri2yq"]
+[ext_resource type="Script" uid="uid://domyi75bwl5ad" path="res://Scripts/GameUI.gd" id="6_peesg"]
+[ext_resource type="Texture2D" uid="uid://clreg520jah1j" path="res://Assets/platformPack_item008.png" id="7_aitf4"]
+[ext_resource type="Texture2D" uid="uid://roqn5ggduftq" path="res://background/platformPack_tile2.png" id="9_lndkr"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rndpx"]
+texture = ExtResource("4_7qsfn")
+texture_region_size = Vector2i(64, 64)
+0:5/0 = 0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 0, 16, 0, 32, 32, -32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7qsfn"]
+texture = ExtResource("5_7qsfn")
+margins = Vector2i(1, 6)
+texture_region_size = Vector2i(64, 64)
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:1/0 = 0
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+12:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+4:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_2fcbi"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_rndpx")
+sources/1 = SubResource("TileSetAtlasSource_7qsfn")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gs0qk"]
+texture = ExtResource("4_7qsfn")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, 32, 32, 32, 32, -32, -32, -32)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 16, -32, 16)
+0:2/0/physics_layer_0/polygon_0/one_way = true
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 0, -32, 0)
+4:0/0 = 0
+4:1/0 = 0
+5:0/0 = 0
+5:1/0 = 0
+2:5/0 = 0
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ri2yq"]
+texture = ExtResource("5_7qsfn")
+margins = Vector2i(1, 6)
+texture_region_size = Vector2i(64, 64)
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+12:2/0 = 0
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:4/0 = 0
+4:4/0 = 0
+1:5/0 = 0
+1:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:5/0 = 0
+2:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+0:6/0 = 0
+0:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:6/0 = 0
+1:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:6/0 = 0
+2:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+4:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_ywwrl"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_gs0qk")
+sources/1 = SubResource("TileSetAtlasSource_ri2yq")
+
+[node name="Level_02" type="Node2D" unique_id=1731535582]
+
+[node name="Player" parent="." unique_id=515231943 instance=ExtResource("1_ma2fm")]
+z_index = 1
+position = Vector2(150, 318)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1358035351]
+position = Vector2(16, 36)
+limit_left = 0
+limit_right = 1985
+limit_bottom = 705
+limit_smoothed = true
+position_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_left_margin = 0.4
+drag_top_margin = 0.4
+drag_right_margin = 0.4
+drag_bottom_margin = 0.4
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="Coins" type="Node2D" parent="." unique_id=204549948]
+
+[node name="Coin" parent="Coins" unique_id=816095530 instance=ExtResource("2_3xfg0")]
+position = Vector2(550, 120)
+
+[node name="Coin2" parent="Coins" unique_id=1457158392 instance=ExtResource("2_3xfg0")]
+position = Vector2(1040, 450)
+
+[node name="Coin3" parent="Coins" unique_id=1259942990 instance=ExtResource("2_3xfg0")]
+position = Vector2(1950, 355)
+
+[node name="GameManager" type="Node2D" parent="." unique_id=897764914]
+script = ExtResource("3_lndkr")
+
+[node name="Level" type="Node2D" parent="." unique_id=921047707]
+
+[node name="Traps" type="TileMapLayer" parent="Level" unique_id=947597481 groups=["Traps"]]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAASAAMAAQAIAAEAAAATAAMAAQAIAAEAAAAUAAMAAQAIAAEAAAAcAAoAAQAIAAEAAAAdAAoAAQAIAAEAAAAeAAoAAQAIAAEAAAAcAAsAAQAHAAEAAAAdAAsAAQAHAAEAAAAeAAsAAQAHAAEAAAAeAAwAAQAHAAEAAAAdAAwAAQAHAAEAAAAcAAwAAQAHAAEAAAAGAAUAAQAEAAEAAAAHAAUAAQAEAAEAAAAIAAUAAQAEAAEAAAAJAAUAAQAEAAEAAAAKAAUAAQAEAAEAAAALAAUAAQAEAAEAAAALAAQAAQAEAAEAAAAKAAQAAQAEAAEAAAAJAAQAAQAEAAEAAAAIAAQAAQAEAAEAAAAHAAQAAQAEAAEAAAAGAAQAAQAEAAEAAAAGAAMAAQAFAAEAAAAHAAMAAQAFAAEAAAAIAAMAAQAFAAEAAAAJAAMAAQAFAAEAAAAKAAMAAQAFAAEAAAALAAMAAQAFAAEAAAA=")
+tile_set = SubResource("TileSet_2fcbi")
+
+[node name="Ground" type="TileMapLayer" parent="Level" unique_id=417195470]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAAGAAoAAQABAAMAAAAHAAoAAQABAAMAAAAIAAoAAQABAAMAAAAJAAoAAQABAAMAAAAKAAoAAQABAAMAAAALAAoAAQABAAMAAAAMAAoAAQABAAMAAAANAAoAAQABAAMAAAAOAAoAAQABAAMAAAAPAAoAAQABAAMAAAAQAAoAAQABAAMAAAASAAoAAQABAAMAAAATAAoAAQABAAMAAAAUAAoAAQABAAMAAAAVAAoAAQABAAMAAAAWAAoAAQABAAMAAAAXAAoAAQABAAMAAAAYAAoAAQABAAMAAAAZAAoAAQABAAMAAAAaAAoAAQABAAMAAAAfAAkAAQABAAMAAAAfAAgAAQABAAMAAAAbAAoAAQABAAMAAAAfAAoAAQABAAMAAAAfAAcAAQABAAMAAAAfAAYAAQABAAMAAAAfAAUAAQABAAMAAAAfAAQAAQABAAMAAAAfAAMAAQABAAMAAAAfAAIAAQABAAMAAAAfAAEAAQABAAMAAAAfAAAAAQABAAMAAAAAAAQAAQABAAMAAAAAAAEAAQABAAMAAAAAAAIAAQABAAMAAAAAAAMAAQABAAMAAAAAAAUAAQABAAMAAAAAAAYAAQABAAMAAAAAAAcAAQABAAMAAAAAAAgAAQABAAMAAAAAAAkAAQABAAMAAAAAAAoAAQABAAMAAAABAAoAAQABAAMAAAACAAoAAQABAAMAAAADAAoAAQABAAMAAAAEAAoAAQABAAMAAAAFAAoAAQABAAMAAAAFAAYAAQABAAMAAAAEAAIAAQAAAAMAAAAFAAIAAQAAAAMAAAAFAAUAAQABAAMAAAAFAAQAAQABAAMAAAAFAAMAAQABAAMAAAAAAAAAAQABAAMAAAAGAAYAAQABAAMAAAAHAAYAAQABAAMAAAAIAAYAAQABAAMAAAAJAAYAAQABAAMAAAAKAAYAAQABAAMAAAALAAYAAQABAAMAAAAMAAYAAQABAAMAAAAMAAUAAQABAAMAAAAMAAQAAQABAAMAAAAMAAMAAQABAAMAAAAMAAIAAQAAAAMAAAANAAIAAQAAAAMAAAAOAAIAAQAAAAMAAAAPAAIAAQAAAAMAAAAQAAIAAQAAAAMAAAAHAAIAAQACAAMAAAAIAAIAAQACAAMAAAARAAQAAQABAAMAAAARAAUAAQABAAMAAAARAAYAAQABAAMAAAARAAcAAQABAAMAAAARAAIAAQAAAAMAAAARAAMAAQABAAMAAAASAAQAAQABAAMAAAATAAQAAQABAAMAAAAUAAQAAQABAAMAAAAVAAQAAQABAAMAAAAWAAQAAQABAAMAAAAVAAMAAQABAAMAAAAWAAMAAQABAAMAAAAWAAIAAQABAAMAAAAVAAIAAQABAAMAAAAYAAQAAQABAAMAAAAZAAQAAQABAAMAAAAaAAQAAQABAAMAAAAbAAsAAQABAAMAAAAbAAwAAQABAAMAAAAbAA0AAQABAAMAAAAcAA0AAQABAAMAAAAdAA0AAQABAAMAAAAeAA0AAQABAAMAAAAfAA0AAQABAAMAAAAfAAwAAQABAAMAAAAfAAsAAQABAAMAAAAdAAYAAQABAAMAAAAeAAYAAQABAAMAAAARAAoAAQABAAMAAAAUAAkAAQAJAAYAAAAUAAgAAQAJAAUAAAAVAAgAAQAKAAUAAAAVAAkAAQAKAAYAAAAWAAkAAQAGAAYAAAAXAAkAAQAHAAYAAAAWAAgAAQAGAAUAAAAXAAgAAQAHAAUAAAAWAAEAAQALAAYAAAAWAAAAAQALAAUAAAABAAUAAQAAAAYAAAACAAUAAQABAAYAAAADAAUAAQACAAYAAAAEAAUAAQABAAMAAAAEAAQAAQABAAMAAAAEAAMAAQABAAMAAAAEAAYAAQABAAMAAAAPAAcAAQABAAUAAAAQAAcAAQACAAUAAAAbAAgAAQAAAAYAAAAcAAgAAQABAAYAAAAdAAgAAQACAAYAAAATAAkAAQADAAMAAAAYAAkAAQADAAMAAAAaAAkAAQAEAAMAAAALAAkAAQAEAAMAAAAEAAkAAQAEAAMAAAAJAAkAAQAHAAYAAAABAAkAAQADAAMAAAAVAAEAAQADAAMAAAAaAAMAAQAEAAMAAAAGAAkAAQAJAAYAAAAHAAkAAQAKAAYAAAAGAAgAAQAJAAUAAAAHAAgAAQAKAAUAAAAIAAkAAQAGAAYAAAAIAAgAAQAGAAUAAAAJAAgAAQAHAAUAAAAFAAkAAQADAAMAAAAKAAkAAQADAAMAAAASAAkAAQAEAAMAAAAZAAMAAQAIAAYAAAAZAAIAAQAIAAUAAAAPAAEAAQAGAAYAAAAQAAEAAQAHAAYAAAAPAAAAAQAGAAUAAAAQAAAAAQAHAAUAAAANAAEAAQAJAAYAAAAOAAEAAQAKAAYAAAANAAAAAQAJAAUAAAAOAAAAAQAKAAUAAAADAAQAAQABAAUAAAA=")
+tile_set = SubResource("TileSet_ywwrl")
+
+[node name="SpawnPoint" type="Marker2D" parent="Level" unique_id=1516992507]
+unique_name_in_owner = true
+position = Vector2(232, 328)
+
+[node name="TutorialText" type="Node2D" parent="." unique_id=1244777700]
+
+[node name="Credits" type="Label" parent="TutorialText" unique_id=1793157469]
+offset_left = 844.0
+offset_top = 550.0
+offset_right = 1109.0
+offset_bottom = 635.0
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("5_ri2yq")
+theme_override_font_sizes/font_size = 32
+text = "thanks for 
+playing along!"
+horizontal_alignment = 1
+
+[node name="UserInterface" type="CanvasLayer" parent="." unique_id=1860935429]
+
+[node name="GameUI" type="Control" parent="UserInterface" unique_id=1055711418]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("6_peesg")
+
+[node name="Score" type="Control" parent="UserInterface/GameUI" unique_id=1699967013]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScoreTexture" type="TextureRect" parent="UserInterface/GameUI/Score" unique_id=1467632167]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 116.0
+offset_bottom = 116.0
+texture = ExtResource("7_aitf4")
+stretch_mode = 4
+
+[node name="ScoreLabel" type="Label" parent="UserInterface/GameUI/Score" unique_id=252784181]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 104.0
+offset_top = 42.0
+offset_right = 148.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0.910156, 0.730469, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("5_ri2yq")
+theme_override_font_sizes/font_size = 32
+text = "x 3"
+
+[node name="PlatformPackTile2" type="Sprite2D" parent="." unique_id=1819827780]
+show_behind_parent = true
+position = Vector2(1413, 430)
+scale = Vector2(2.8626313, 2.9195704)
+texture = ExtResource("9_lndkr")
